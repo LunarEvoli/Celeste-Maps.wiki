@@ -9,7 +9,7 @@ Below you can find brief descriptions and trivia around all maps that have been 
 * Chapter 1 no longer requires a demodash when carrying the Golden
 * Chapter 1 is now named 'Cryonic Civilisation' to fit its decoration
 * Chapter 2 is semi-decorated
-* Chapter 4 has outline indicators in its rooms for wind changes
+* Chapter 4 has dropped most wind triggers in favour of the room's wind setting. Some instances of outlines and triggers (as in the final room) remain
 * Chapter 5 has a dedicated room to teach fastbubbling
 * Chapter 6 has dropped its heart switches in accordance with regular secret rooms
 * Chapter 6 has two practice rooms
