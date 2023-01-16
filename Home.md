@@ -4,6 +4,7 @@ Below you can find brief descriptions and trivia around all maps that have been 
 
 ## Relevant Wiki Corrections
 
+* Chapter 0 is decorated
 * Chapter 1 is decorated
 * Chapter 1 no longer requires a demodash when carrying the Golden
 * Chapter 1 is now named 'Cryonic Civilisation' to fit its decoration
@@ -16,6 +17,14 @@ Below you can find brief descriptions and trivia around all maps that have been 
 * All chapters have working codebreaker rooms and spaceberry challenges
 * The story within chapters differs and is canonical. This one is similar but not similar enough to be canonical anymore
 * Spelling bad, now better
+
+## Prologue
+
+The Prologue is, as the name would imply, a short prologue to the actual campaign. It introduces the concept of the longer cassette rooms as a reoccurring theme and uses the same inventory as the vanilla prologue would. It therefore makes use of dashless gameplay and prioritizes a better difficulty progression than is currently the case with chapter 1. Despite being rather tiny in size, it still entails the usual secret rooms and the accompanying moonberry challenge, which fittingly sits at the lowest rank in terms of difficulty as was intended. The story here is more or less contained within chapter 1's summary.
+
+### Required Technique
+
+-Neutrals (only for secret rooms)
 
 ## Chapter 1 (Cryonic Civilisation)
 
