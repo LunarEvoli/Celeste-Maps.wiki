@@ -168,3 +168,13 @@ _Determined and strengthened by resolve, Madeline marched into the sweltering de
 -neutrals
 -ice/lava block gameplay
 -demodashing (only for secrets)
+
+## Epilogue ~ Core
+
+This chapter is more or less an excuse to introduce some unhinged sideways jumpthrough mechanics that have not had their time to shine yet. It's an overall stepdown in difficulty when compared to chapter 8 (with a few exceptions) and, as is common for a prologue or an epilogue map, has no dashes to speak of. I'd even argue that a dashless environment is where sideways jumpthrough tech shinest the brightest as it simplifies level design and prevents unwarranted cheese. This map also marks the first usage of savestate testing, which is extremely nice to have. It's just a bit unfortunate that reloading the level is not saved within the last savestate, so if anything has changed since the last reload it just won't be there after a single death. This can be circumvented by reloading and then placing a new savestate, but doing that every single time is a bit iffy, especially as it seems to mess with cassette blocks. I've also used moving flag touch switches in actual gameplay, whereas these types of switches had only appeared a single time so far. Alas, I'm slightly disappointed that I could not get a specific setup to work. It involes spinning an analog stick. That might be insightful or it might not be, that's up to you. The replacement is some momentum carry by quickly hopping while crouched. This is somewhat fun but feels incredibly janky. It really baffles me how I got that jump on the first try. 
+All the relevant files are already here, which is also a first. Gotta have an upgrade in quality at some point. Deco will have to wait a bit though. The progression is what's important now.
+Story may as well not exist but just in case you do want something it's contained in the map. Cutscenes really make all the difference.
+
+### Required Technique
+
+-Sideways Jumpthrough (Tech)
