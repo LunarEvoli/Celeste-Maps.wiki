@@ -21,6 +21,7 @@ Below you can find brief descriptions and trivia around all maps that have been 
 * Chapter 6 has two practice rooms
 * Chapter 6 is not the first chapter to have regular strawberries
 * Chapter 7 is definitely harder than chapter 6
+* Chapter 7 now requires dream hypers
 * All chapters have secret rooms
 * All chapters have working codebreaker rooms and spaceberry challenges
 * The story within chapters differs and is canonical. This one is similar but not similar enough to be canonical anymore
