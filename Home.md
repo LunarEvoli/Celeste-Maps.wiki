@@ -10,6 +10,8 @@ Below you can find brief descriptions and trivia around all maps that have been 
 * Chapter 3 is decorated
 * Chapter 4 is decorated
 * Chapter 5 is decorated
+* Chapter 6 is decorated
+* Chapter 7 is decorated
 
 * Chapter 1 no longer requires a demodash when carrying the Golden
 * Chapter 1 is now named 'Cryonic Civilisation' to fit its decoration
